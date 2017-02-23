@@ -1,0 +1,1 @@
+The goal of this page will be to provide a very brief overview of sha, blade, mac and hmac.

@@ -1,1 +1,0 @@
-MAC, HMAC, HASH, SHA, what?
