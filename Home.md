@@ -7,6 +7,7 @@ Welcome to The Go-Alone Wiki!
 1. <a href="#what">What Is Go-Alone?</a>
 1. <a href="#usecase">What Is the expected use case for Go-Alone?</a>
 1. <a href="#security">How Secure Is Go-Alone?</a>
+1. <a href="#performance">How Performant Is Go-Alone?</a>
 
 <a name="what" />
 ## What Is Go-Alone?
